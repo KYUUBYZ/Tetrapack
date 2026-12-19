@@ -92,7 +92,7 @@ Work session
 
 **1.25h**
 
-In this hour and a quarter i tried soldering the rp2040-zero to the header pin that i will then connect to the PCB, i failed miserably, i don't understand why i can't solder them, maybe its because i'm not using flux, probably actually, no nevermind, they're header pins, i've never seen them being soldered with flux.
+In this hour and a quarter i tried soldering the rp2040-zero to the header pin that i will then connect to the PCB, i failed miserably, i don't understand why i can't solder them, maybe its because i'm not using flux, probably actually, no nevermind, they're header pins, i've never seen them being soldered with flux. 
 This is the situation right now:
 
 ![image](https://halflife.hackclub-assets.com/sessions/3nBUVsm67PsZ288GVijl2F9KQpH0kUdN/bc3d68d27d7900704ef5727b9d09cf6f88e56331beeba901b44b5df668569f84.png)
@@ -117,7 +117,7 @@ In this long session of soldering and desoldering and soldering again I almost f
 Photo took mid-action:
 ![59466](https://halflife.hackclub-assets.com/sessions/3nBUVsm67PsZ288GVijl2F9KQpH0kUdN/5482661c35072e639583d6ef93481165286d5d2edee1f804bb80d4e261d87b55.jpg)
 
-How Tetrapack looks right now:
+How Tetrapack looks right now: 
 
 ![59473](https://halflife.hackclub-assets.com/sessions/3nBUVsm67PsZ288GVijl2F9KQpH0kUdN/272a0e191bd56a56d5fae537da43b6993c769947e5c7fba969c56229fb2960b8.jpg)
 
