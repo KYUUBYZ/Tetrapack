@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 20.8h | 14 |
+| Week 1 | Tier 1 | 19h | 14 |
 
 ## Contents
 
@@ -27,7 +27,7 @@
 11. [2026-11-18: In this long session of soldering and desoldering and soldering again I almost finished Tetrapack, in this session I soldered all the 9 switches ( I had to desolder 3 of them because they weren't stra](#2026-11-18-in-this-long-session-of-soldering-and-desoldering)
 12. [2026-12-19: This was supposed to be the last Devlog of Tetrapack:](#2026-12-19-this-was-supposed-to-be-the-last-devlog-of-tetrap)
 13. [2026-12-20: In this Session i haven't done that much: i desoldered the RP2040-zero and the 0.91inch OLED screen, the most difficult one was the RP2040-ZERO because i almost melted the plastic that keeps it stable](#2026-12-20-in-this-session-i-havent-done-that-much-i-desolde)
-14. [2026-12-22: In this Long session i finally finished Building Hakronomia,It's fantastic!!](#2026-12-22-in-this-long-session-i-finally-finished-building-)
+14. [2026-12-22: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa](#2026-12-22-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)
 
 ## Design
 
@@ -152,12 +152,14 @@ In this Session i haven't done that much: i desoldered the RP2040-zero and the 0
 
 ![image](https://halflife.hackclub-assets.com/sessions/3nBUVsm67PsZ288GVijl2F9KQpH0kUdN/76ef5c086e5172c987a0c60d4eafcf5c8d13538e965b467cc6c257616073b262.png)
 
-### 2026-12-22: In this Long session i finally finished Building Hakronomia,It's fantastic!!
+### 2026-12-22: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
-**2.57h**
+**0.77h**
 
-In this Long session i finally finished Building Hakronomia,It's fantastic!!
-After a lot of soldering and desoldering, it came out pretty well, it works and it's not eve that bad for the budget we had.
-I had some problems while soldering the 3.5mm Jack input (for example it almost melt) but i pulled my magic technique (praying it didn't broke) and everything worked pretty well.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
-[Timelapse](https://lookout.hackclub.com/api/media/61267ee7-963e-4918-9b23-e7f6bd95de3f/video.mp4)
+(Please Half life staff delete these entries)
+
+![Hakronomia-cart](https://halflife.hackclub-assets.com/sessions/3nBUVsm67PsZ288GVijl2F9KQpH0kUdN/a4e91499da2be45e88596efd2b14fcd56a849eb0cef23ea84feb68490e2a394d.png)
+
+![Hakronomia-PCB](https://halflife.hackclub-assets.com/sessions/3nBUVsm67PsZ288GVijl2F9KQpH0kUdN/6e619bcfb694e9846473e7737ee91b59a71972e8199aaf61fd782a6d6089e6c6.png)
